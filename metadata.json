@@ -1,0 +1,6 @@
+{
+  "name": "WellMind Health",
+  "description": "ระบบประเมินและติดตามสุขภาพองค์รวม พร้อมคำนวณคะแนน แปลผลอัตโนมัติ และบันทึกข้อมูลลง Google Sheets",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
